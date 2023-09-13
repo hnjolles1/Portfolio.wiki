@@ -34,7 +34,7 @@ Click on links to sample sites built with [Slate](https://github.com/slatedocs/s
 3. Open the index file
 
 ## Data Extraction Services Platform 
-The [API PROGRAMMER GUIDE OVERVIEW](https://drive.google.com/file/d/1oVPXHAQ9COQhIDoGT4cRtkBg_o8WYXJp/view?usp=drive_link), one of a set for programming with the Data Extraction Services Platform API, covers basic introductory information about the platform and describes the content and features that you can access with it including: 
+The [API PROGRAMMER GUIDE OVERVIEW](https://drive.google.com/file/d/1oVPXHAQ9COQhIDoGT4cRtkBg_o8WYXJp/view?usp=sharing), one of a set for programming with the Data Extraction Services Platform API, covers basic introductory information about the platform and describes the content and features that you can access with it including: 
 - Software API Sample Code for Microsoft Visual C#
 - Best use scenarios for requesting and retrieving content
 
